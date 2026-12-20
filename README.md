@@ -5,7 +5,7 @@ I develop and backport addons for **World of Warcraft: Mists of Pandaria (5.4.8)
 ### 🛠️ My Addons & Packs
 
 * **[DragonUI](https://github.com/Bulbasaur-TwinStar/DragonUI)** — Modern Dragonflight-style UI overhaul backported for MoP 5.4.8 ([Releases](https://github.com/Bulbasaur-TwinStar/DragonUI/releases/tag/v2.8)).
-* **[TwinGear](https://github.com/Bulbasaur-TwinStar/TwinGear)** — Gear Audit, Stat Engine, Raid Scanner & Account Roster ([Releases](https://github.com/Bulbasaur-TwinStar/TwinGear/releases/tag/v2.3.4)).
+* **[TwinGear](https://github.com/Bulbasaur-TwinStar/TwinGear)** — Gear Audit, Stat Engine, Raid Scanner & Account Roster ([Releases](https://github.com/Bulbasaur-TwinStar/TwinGear/releases/tag/v2.4.0).
 * **[TwinStar Addon Pack](https://github.com/Bulbasaur-TwinStar/TwinStar---MoP-5.4.8---AddonPack)** — Curated collection of essential PvE & QoL addons like DBM, Recount, and Decursive ([Releases](https://github.com/Bulbasaur-TwinStar/TwinStar---MoP-5.4.8---AddonPack/releases/tag/v1.0)).
 
 ### 📥 How to Install
